@@ -1,6 +1,6 @@
 {% set name = "reef3d" %}
-{% set version = "26.08" %}
-{% set sha256 = "6f13adf4e5b7d15b5dd2dbbbe1c247a8a502ac201fe53967515c728f79bc7400" %}
+{% set version = "26.12" %}
+{% set sha256 = "cca57e65ba14827490a0625483370aeb92ed121d54feef91763430b1debee89e" %}
 
 {% set mpi = mpi or 'openmpi' %}
 
